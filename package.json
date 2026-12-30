@@ -1,0 +1,55 @@
+{
+  "name": "dsh-active-sessions",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Adds an Active sessions area above the Workspace list in the DSH sidebar.",
+  "license": "MIT",
+  "author": "MrWhatHuang",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MrWhatHuang/dsh-active-sessions.git"
+  },
+  "homepage": "https://github.com/MrWhatHuang/dsh-active-sessions#readme",
+  "bugs": {
+    "url": "https://github.com/MrWhatHuang/dsh-active-sessions/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh",
+    "active-sessions"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

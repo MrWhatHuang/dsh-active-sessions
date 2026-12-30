@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Active sessions",
+    "description": "Adds an Active sessions area above the Workspace list in the sidebar. It collects Sessions that are running, awaiting you, have a completion to review, or were active in the last 10 minutes (adjustable in Settings → Active sessions). Hover a Session title for the Locate workspace, Drop active, and Always active icon buttons. Locate workspace expands and scrolls to the Session's Workspace; Drop active removes it from this area until the next activity; Always active keeps it in the area across reloads."
+  }
+}
