@@ -8,7 +8,7 @@
  * section in front of it, sharing the same standard hooks and stores.
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-active-sessions',
+  id: 'dsh-active-sessions',
   factory(require) {
     const React = require('react')
     const h = React.createElement
